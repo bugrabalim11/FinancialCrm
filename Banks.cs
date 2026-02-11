@@ -7,7 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace FinancialCrm.Models1
+namespace FinancialCrm
 {
     using System;
     using System.Collections.Generic;

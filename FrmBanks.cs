@@ -1,4 +1,4 @@
-﻿using FinancialCrm.Models1;
+﻿
 using System;
 using System.Linq;
 using System.Windows.Forms;
@@ -12,7 +12,7 @@ namespace FinancialCrm
             InitializeComponent();
         }
 
-        FinancialCrmDbEntities1 db = new FinancialCrmDbEntities1();
+        FinancialCrmDbEntities db = new FinancialCrmDbEntities();
 
         private void FrmBanks_Load(object sender, EventArgs e)
         {

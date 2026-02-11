@@ -7,16 +7,16 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace FinancialCrm.Models1
+namespace FinancialCrm
 {
     using System;
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class FinancialCrmDbEntities1 : DbContext
+    public partial class FinancialCrmDbEntities : DbContext
     {
-        public FinancialCrmDbEntities1()
-            : base("name=FinancialCrmDbEntities1")
+        public FinancialCrmDbEntities()
+            : base("name=FinancialCrmDbEntities")
         {
         }
     

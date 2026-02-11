@@ -7,20 +7,15 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace FinancialCrm.Models1
+namespace FinancialCrm
 {
     using System;
     using System.Collections.Generic;
     
-    public partial class BankProcesses
+    public partial class Users
     {
-        public int BankProcessId { get; set; }
-        public string Description { get; set; }
-        public Nullable<System.DateTime> ProcessDate { get; set; }
-        public string ProcessType { get; set; }
-        public Nullable<decimal> Amount { get; set; }
-        public Nullable<int> BankId { get; set; }
-    
-        public virtual Banks Banks { get; set; }
+        public int UserId { get; set; }
+        public string UserName { get; set; }
+        public string Password { get; set; }
     }
 }

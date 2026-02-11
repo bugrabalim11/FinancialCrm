@@ -7,15 +7,16 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace FinancialCrm.Models1
+namespace FinancialCrm
 {
     using System;
     using System.Collections.Generic;
     
-    public partial class Users
+    public partial class Bills
     {
-        public int UserId { get; set; }
-        public string UserName { get; set; }
-        public string Password { get; set; }
+        public int BillId { get; set; }
+        public string BillTitle { get; set; }
+        public Nullable<decimal> BillAmount { get; set; }
+        public string BillPeriod { get; set; }
     }
 }

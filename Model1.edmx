@@ -207,7 +207,7 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <EntityContainer Name="FinancialCrmDbEntities1" annotation:LazyLoadingEnabled="true">
+        <EntityContainer Name="FinancialCrmDbEntities" annotation:LazyLoadingEnabled="true">
           <EntitySet Name="BankProcesses" EntityType="Self.BankProcesses" />
           <EntitySet Name="Banks" EntityType="Self.Banks" />
           <EntitySet Name="Bills" EntityType="Self.Bills" />
@@ -229,7 +229,7 @@
     <!-- C-S mapping content -->
     <edmx:Mappings>
       <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
-        <EntityContainerMapping StorageEntityContainer="FinancialCrmDbModelStoreContainer" CdmEntityContainer="FinancialCrmDbEntities1">
+        <EntityContainerMapping StorageEntityContainer="FinancialCrmDbModelStoreContainer" CdmEntityContainer="FinancialCrmDbEntities">
           <EntitySetMapping Name="BankProcesses">
             <EntityTypeMapping TypeName="FinancialCrmDbModel.BankProcesses">
               <MappingFragment StoreEntitySet="BankProcesses">

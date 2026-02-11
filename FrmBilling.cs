@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using FinancialCrm.Models1;
+
 
 namespace FinancialCrm
 {
@@ -17,7 +17,7 @@ namespace FinancialCrm
         {
             InitializeComponent();
         }
-        FinancialCrmDbEntities1 db = new FinancialCrmDbEntities1();
+        FinancialCrmDbEntities db = new FinancialCrmDbEntities();
         private void FrmBilling_Load(object sender, EventArgs e)
         {
             var values = db.Bills.ToList();

@@ -7,13 +7,13 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using FinancialCrm.Models1;
+
 
 namespace FinancialCrm
 {
     public partial class FrmDashboard : Form
     {
-        FinancialCrmDbEntities1 db = new FinancialCrmDbEntities1();
+        FinancialCrmDbEntities db = new FinancialCrmDbEntities();
         int count = 0;
         public FrmDashboard()
         {
