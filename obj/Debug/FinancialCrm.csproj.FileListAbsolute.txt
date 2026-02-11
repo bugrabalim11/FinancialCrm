@@ -1,0 +1,17 @@
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\bin\Debug\FinancialCrm.exe.config
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\bin\Debug\FinancialCrm.exe
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\bin\Debug\FinancialCrm.pdb
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.csproj.AssemblyReference.cache
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.FrmBanks.resources
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.Properties.Resources.resources
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.csproj.GenerateResource.cache
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.csproj.CoreCompileInputs.cache
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.exe
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.pdb
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\bin\Debug\EntityFramework.dll
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\bin\Debug\EntityFramework.xml
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\Financia.1DE9CF8F.Up2Date
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.FrmBilling.resources
+C:\Users\bugra\source\repos\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.FrmDashboard.resources
